@@ -34,7 +34,41 @@
      "sha256": "ac1b993f6bf98d3f4f4bb0056ea9e498a8cbfe43aad8789c93c397836fab44d9"
     }
    }
+  },
+  {
+   "id": "lisbonne",
+   "names": {
+    "local": "Lisboa",
+    "fr": "Lisbonne",
+    "en": "Lisbon"
+   },
+   "country": "PT",
+   "bbox": [
+    -9.235,
+    38.69,
+    -9.09,
+    38.796
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/lisbonne-2026-12-27/basemap.pmtiles",
+     "size": 10925165,
+     "sha256": "1da8612e0fb7e85a6e5629b6d70241a0c9b9cbff6a120a7fc897fc3bb4b977fa"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/lisbonne-2026-12-27/places.sqlite",
+     "size": 3309568,
+     "sha256": "4342a28797aa69884002a80bb194049f25bacdfca13a6dc605037693303f8fdc"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/lisbonne-2026-12-27/routing.bin",
+     "size": 4064648,
+     "sha256": "4229de1afec18ba6a6f9b5d6a529245c786c0e7730a006f2ed316326cbfced3c"
+    }
+   }
   }
  ],
- "generatedAt": "2026-12-27T15:13:33Z"
+ "generatedAt": "2026-12-27T15:18:30Z"
 }
