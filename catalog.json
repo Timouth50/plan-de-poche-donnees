@@ -36,6 +36,40 @@
    }
   },
   {
+   "id": "kuala-lumpur",
+   "names": {
+    "local": "Kuala Lumpur",
+    "fr": "Kuala Lumpur",
+    "en": "Kuala Lumpur"
+   },
+   "country": "MY",
+   "bbox": [
+    101.61,
+    3.03,
+    101.765,
+    3.25
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/kuala-lumpur-2026-12-27/basemap.pmtiles",
+     "size": 17212335,
+     "sha256": "cf26ce9fbb934411c653c1bf7a613ddcda03ca737b9ebf79426b15a59205aa89"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/kuala-lumpur-2026-12-27/places.sqlite",
+     "size": 4648960,
+     "sha256": "900a99b4fb19a9844e5e938b548e5e88e5fce398aab819e2f8ba32b4ec5b1415"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/kuala-lumpur-2026-12-27/routing.bin",
+     "size": 6258509,
+     "sha256": "af697c6091b012154d895be52d7ad91c14f0277a5e5de944978399d3314a694c"
+    }
+   }
+  },
+  {
    "id": "lisbonne",
    "names": {
     "local": "Lisboa",
@@ -139,5 +173,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-27T17:22:46Z"
+ "generatedAt": "2026-12-27T17:33:49Z"
 }
