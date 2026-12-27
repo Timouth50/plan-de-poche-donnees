@@ -1,0 +1,40 @@
+{
+ "catalogVersion": 1,
+ "cities": [
+  {
+   "id": "bayeux",
+   "names": {
+    "local": "Bayeux",
+    "fr": "Bayeux",
+    "en": "Bayeux"
+   },
+   "country": "FR",
+   "bbox": [
+    -0.735,
+    49.255,
+    -0.67,
+    49.295
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bayeux-2026-12-27/basemap.pmtiles",
+     "size": 2685363,
+     "sha256": "55813a88d3a3348e5825734367923df80b6beaaf3e1a9b1a6406fce041aa8b49"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bayeux-2026-12-27/places.sqlite",
+     "size": 184320,
+     "sha256": "6956b30a6465a23c4a6fa6aaa3f3f5b65c47ae8303028e7b5eaecaf8afd771eb"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bayeux-2026-12-27/routing.bin",
+     "size": 273109,
+     "sha256": "ac1b993f6bf98d3f4f4bb0056ea9e498a8cbfe43aad8789c93c397836fab44d9"
+    }
+   }
+  }
+ ],
+ "generatedAt": "2026-12-27T15:13:33Z"
+}
