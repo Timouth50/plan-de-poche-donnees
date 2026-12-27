@@ -70,6 +70,40 @@
    }
   },
   {
+   "id": "saint-aubin-sur-mer-14",
+   "names": {
+    "local": "Saint-Aubin-sur-Mer (Calvados)",
+    "fr": "Saint-Aubin-sur-Mer (Calvados)",
+    "en": "Saint-Aubin-sur-Mer (Calvados)"
+   },
+   "country": "FR",
+   "bbox": [
+    -0.435,
+    49.308,
+    -0.345,
+    49.345
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/saint-aubin-sur-mer-14-2026-12-27/basemap.pmtiles",
+     "size": 1720534,
+     "sha256": "d78a600f0a28d3224e8a91d7beb8a01f7b2961c2646f659476dad6fa39f4ca60"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/saint-aubin-sur-mer-14-2026-12-27/places.sqlite",
+     "size": 143360,
+     "sha256": "0ebbd76a9877df7cf838ceb35b1c625e1ebac9e2ca945bb1f20445e59bfdd937"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/saint-aubin-sur-mer-14-2026-12-27/routing.bin",
+     "size": 147972,
+     "sha256": "77b1a30c97dd1dac4457ec26eb0f49abc7f8d919566d71c34c1ce48caa601623"
+    }
+   }
+  },
+  {
    "id": "tokyo-centre",
    "names": {
     "local": "東京都心",
@@ -105,5 +139,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-27T15:23:03Z"
+ "generatedAt": "2026-12-27T17:22:46Z"
 }
