@@ -2,6 +2,40 @@
  "catalogVersion": 1,
  "cities": [
   {
+   "id": "arrecife",
+   "names": {
+    "local": "Arrecife",
+    "fr": "Arrecife",
+    "en": "Arrecife"
+   },
+   "country": "ES",
+   "bbox": [
+    -13.62,
+    28.935,
+    -13.48,
+    29.01
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/arrecife-2026-12-27/basemap.pmtiles",
+     "size": 1541861,
+     "sha256": "7ae5ecb7caca714541fee1fb748fb68df83a80c90cb7433397ade7d6cab19660"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/arrecife-2026-12-27/places.sqlite",
+     "size": 348160,
+     "sha256": "938d9ad293a8147b9871c59f62afbf595bbafd143e58e4b51f8a80972f9951a9"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/arrecife-2026-12-27/routing.bin",
+     "size": 455100,
+     "sha256": "3083ce074f006066afa57504dc7d73660ff201ca850d6d94ff57c024e54bc538"
+    }
+   }
+  },
+  {
    "id": "bayeux",
    "names": {
     "local": "Bayeux",
@@ -32,6 +66,144 @@
      "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bayeux-2026-12-27/routing.bin",
      "size": 273109,
      "sha256": "ac1b993f6bf98d3f4f4bb0056ea9e498a8cbfe43aad8789c93c397836fab44d9"
+    }
+   }
+  },
+  {
+   "id": "funchal",
+   "names": {
+    "local": "Funchal",
+    "fr": "Funchal",
+    "en": "Funchal"
+   },
+   "country": "PT",
+   "bbox": [
+    -16.975,
+    32.63,
+    -16.865,
+    32.69
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/funchal-2026-12-27/basemap.pmtiles",
+     "size": 3665991,
+     "sha256": "3ae4f02afe490a174ab2b4fc595dc2b48307f1045ea9b0989cdb63ea4fe455e9"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/funchal-2026-12-27/places.sqlite",
+     "size": 991232,
+     "sha256": "1363fbf57de9e8d5c8d89d71c9aafd227bad2f9727cbd372b577a54350e63a5c"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/funchal-2026-12-27/routing.bin",
+     "size": 1142940,
+     "sha256": "e3bf5c9cefb1145fc48785a437bee932ee2121d76993ef5d5716091b4599c716"
+    }
+   }
+  },
+  {
+   "id": "heraklion",
+   "names": {
+    "local": "Ηράκλειο",
+    "fr": "Héraklion",
+    "en": "Heraklion",
+    "latin": "Irákleio"
+   },
+   "country": "GR",
+   "bbox": [
+    25.085,
+    35.285,
+    25.205,
+    35.35
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/heraklion-2026-12-27/basemap.pmtiles",
+     "size": 2696736,
+     "sha256": "b6bc77d73b10d582a1c9d806632f6bee5117e074d1d0412056aeebc24ede9df2"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/heraklion-2026-12-27/places.sqlite",
+     "size": 589824,
+     "sha256": "592985760cd90cde62dc81f7010659302b947f46bcf706f224fab0f25e8b387b"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/heraklion-2026-12-27/routing.bin",
+     "size": 844727,
+     "sha256": "4fea7190fe2ae008a691c0aa4f4df3233d4002808fb4d4e71417b3fbc507fbc8"
+    }
+   }
+  },
+  {
+   "id": "istanbul",
+   "names": {
+    "local": "İstanbul",
+    "fr": "Istanbul",
+    "en": "Istanbul"
+   },
+   "country": "TR",
+   "bbox": [
+    28.93,
+    40.97,
+    29.065,
+    41.095
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/istanbul-2026-12-27/basemap.pmtiles",
+     "size": 11153998,
+     "sha256": "c7d54c1bd244de9d06b6e37ec17b41048461480148991b00402ec979e4e7eb2c"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/istanbul-2026-12-27/places.sqlite",
+     "size": 3596288,
+     "sha256": "11b144a023b348fa85cc439f3bb74757c7057d66900c915befe5e70cd6edbb24"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/istanbul-2026-12-27/routing.bin",
+     "size": 2485543,
+     "sha256": "2e9d388515834f6e71cbe76f419c07febc7fe55de8f3ede36150e459cc3f3e17"
+    }
+   }
+  },
+  {
+   "id": "kavala",
+   "names": {
+    "local": "Καβάλα",
+    "fr": "Kavala",
+    "en": "Kavala",
+    "latin": "Kavála"
+   },
+   "country": "GR",
+   "bbox": [
+    24.36,
+    40.915,
+    24.45,
+    40.965
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/kavala-2026-12-27/basemap.pmtiles",
+     "size": 1214682,
+     "sha256": "1cbbf92fd27a88c9dcbc72bb0a606ddd8594622ae0e9e4e8f8a4b184f0216251"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/kavala-2026-12-27/places.sqlite",
+     "size": 229376,
+     "sha256": "9007b85f683c87cc2fcd1125c43c82faecb5d4fd2d37b032f9930bee6029fb27"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/kavala-2026-12-27/routing.bin",
+     "size": 258364,
+     "sha256": "4bd35d37d5b2806b05820bee32ac7fbfbbcf5d95709602a1f128763e1a41cef4"
     }
    }
   },
@@ -104,6 +276,40 @@
    }
   },
   {
+   "id": "puerto-del-rosario",
+   "names": {
+    "local": "Puerto del Rosario",
+    "fr": "Puerto del Rosario",
+    "en": "Puerto del Rosario"
+   },
+   "country": "ES",
+   "bbox": [
+    -13.9,
+    28.47,
+    -13.84,
+    28.53
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/puerto-del-rosario-2026-12-27/basemap.pmtiles",
+     "size": 718451,
+     "sha256": "91531e3d1c573a86f6b0065dab13f462f69e3297c89918d1285f25a6483010c8"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/puerto-del-rosario-2026-12-27/places.sqlite",
+     "size": 118784,
+     "sha256": "38a9314d533a6ef0eab9334b3e4b000e212b72a866cc12060748c252fa5dd03a"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/puerto-del-rosario-2026-12-27/routing.bin",
+     "size": 139693,
+     "sha256": "a207e9127c6464fdb00a6cc79b73607d023c407ba6c566d98f794d24946398eb"
+    }
+   }
+  },
+  {
    "id": "saint-aubin-sur-mer-14",
    "names": {
     "local": "Saint-Aubin-sur-Mer (Calvados)",
@@ -134,6 +340,75 @@
      "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/saint-aubin-sur-mer-14-2026-12-27/routing.bin",
      "size": 147972,
      "sha256": "77b1a30c97dd1dac4457ec26eb0f49abc7f8d919566d71c34c1ce48caa601623"
+    }
+   }
+  },
+  {
+   "id": "santa-cruz-de-tenerife",
+   "names": {
+    "local": "Santa Cruz de Tenerife",
+    "fr": "Santa Cruz de Tenerife",
+    "en": "Santa Cruz de Tenerife"
+   },
+   "country": "ES",
+   "bbox": [
+    -16.335,
+    28.42,
+    -16.22,
+    28.51
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/santa-cruz-de-tenerife-2026-12-27/basemap.pmtiles",
+     "size": 4213261,
+     "sha256": "d793ff86bc767aa3eafcf7c2121944b7e8260187f82d52364be62c4c4275cbca"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/santa-cruz-de-tenerife-2026-12-27/places.sqlite",
+     "size": 937984,
+     "sha256": "6b053f578b661d74681b936eeb6ebc9f4c3a938d3a4d623678a39cd482e436ca"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/santa-cruz-de-tenerife-2026-12-27/routing.bin",
+     "size": 1299704,
+     "sha256": "4a9ce45dcf08468bdea141678772b3980f8dd8eb9ab506e9e11a2e39b1f8d5f4"
+    }
+   }
+  },
+  {
+   "id": "thira",
+   "names": {
+    "local": "Θήρα",
+    "fr": "Santorin (Thira)",
+    "en": "Santorini (Thira)",
+    "latin": "Thíra"
+   },
+   "country": "GR",
+   "bbox": [
+    25.34,
+    36.325,
+    25.495,
+    36.48
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/thira-2026-12-27/basemap.pmtiles",
+     "size": 1607298,
+     "sha256": "a43f080d9d9bc79cb473bd9d3791e011fe8b348cd5d05f504343ee3645cffbf2"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/thira-2026-12-27/places.sqlite",
+     "size": 237568,
+     "sha256": "ff4de0675910e8b0ec87f9e348de6f28961d9ebe641c6f068a64f7349ee1996e"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/thira-2026-12-27/routing.bin",
+     "size": 544206,
+     "sha256": "66384aaa4c47ad3a18fea0570c62d4eb9447817fc64905f7aa15b0a83ffd9c0b"
     }
    }
   },
@@ -171,7 +446,42 @@
      "sha256": "e4d895c1bebd3371395730439e751deeee6c3566c2c498eb07babbbe9bf5d79e"
     }
    }
+  },
+  {
+   "id": "volos",
+   "names": {
+    "local": "Βόλος",
+    "fr": "Volos",
+    "en": "Volos",
+    "latin": "Vólos"
+   },
+   "country": "GR",
+   "bbox": [
+    22.9,
+    39.335,
+    22.995,
+    39.4
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-27",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/volos-2026-12-27/basemap.pmtiles",
+     "size": 2162446,
+     "sha256": "b918389d9679f0441a78b957e0f7d627ed85454bb22178673c81933c93a69652"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/volos-2026-12-27/places.sqlite",
+     "size": 454656,
+     "sha256": "d746e539ec3e206e1a4ceeb8b3c0ea6b2e6e19cdde3f7dbb6fae363a8c033947"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/volos-2026-12-27/routing.bin",
+     "size": 655496,
+     "sha256": "9886960c0e7efcfa905231ff461aff7360e00ad8c4fca7e11cbc80072cbcae95"
+    }
+   }
   }
  ],
- "generatedAt": "2026-12-27T17:33:49Z"
+ "generatedAt": "2026-12-27T17:56:20Z"
 }
