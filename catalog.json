@@ -36,6 +36,74 @@
    }
   },
   {
+   "id": "barcelone",
+   "names": {
+    "local": "Barcelona",
+    "fr": "Barcelone",
+    "en": "Barcelona"
+   },
+   "country": "ES",
+   "bbox": [
+    2.11,
+    41.338,
+    2.228,
+    41.428
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/barcelone-2026-12-28/basemap.pmtiles",
+     "size": 14781677,
+     "sha256": "8806425d8f5b995996ecb09e2bae213f387e6ab1e93307348abe4b1115e3518d"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/barcelone-2026-12-28/places.sqlite",
+     "size": 3264512,
+     "sha256": "ce0b0df465ebdf758a6fc57d43742e439ef2f5f3444e2e931a43de39b5dfdd98"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/barcelone-2026-12-28/routing.bin",
+     "size": 4200714,
+     "sha256": "ec0509f40cc29349d61d641a64cb7d47bd59c4ef93005ee04c623021ba4c8352"
+    }
+   }
+  },
+  {
+   "id": "bari",
+   "names": {
+    "local": "Bari",
+    "fr": "Bari",
+    "en": "Bari"
+   },
+   "country": "IT",
+   "bbox": [
+    16.825,
+    41.098,
+    16.915,
+    41.152
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bari-2026-12-28/basemap.pmtiles",
+     "size": 3021846,
+     "sha256": "cb3dae1a77e19b368d0f100aa11e057d253298a92e0ef286105cfbf7855bea5d"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bari-2026-12-28/places.sqlite",
+     "size": 466944,
+     "sha256": "dc68e089a1532d91515928f43b509ccb67053097bc7642a9e2e07f91709ca6b3"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/bari-2026-12-28/routing.bin",
+     "size": 589185,
+     "sha256": "854b79ff6f771eebb3c33784702e0c73232e2101b208fe079283a3b94be9233b"
+    }
+   }
+  },
+  {
    "id": "bayeux",
    "names": {
     "local": "Bayeux",
@@ -70,6 +138,74 @@
    }
   },
   {
+   "id": "cagliari",
+   "names": {
+    "local": "Cagliari",
+    "fr": "Cagliari",
+    "en": "Cagliari"
+   },
+   "country": "IT",
+   "bbox": [
+    9.085,
+    39.182,
+    9.178,
+    39.25
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/cagliari-2026-12-28/basemap.pmtiles",
+     "size": 3930646,
+     "sha256": "aae9fc002cfef79c5896bdacc35e3ba255f947d22c78f89319b53bbe5c617007"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/cagliari-2026-12-28/places.sqlite",
+     "size": 552960,
+     "sha256": "023c3d7d0703ea73db8e4ac838eb536223b0492a3a24dcc1cfca70c247c588e1"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/cagliari-2026-12-28/routing.bin",
+     "size": 700517,
+     "sha256": "9c2161d55b495ef971dd33b114b27947c55c20291c18293314a4b1e6d17d387f"
+    }
+   }
+  },
+  {
+   "id": "catane",
+   "names": {
+    "local": "Catania",
+    "fr": "Catane",
+    "en": "Catania"
+   },
+   "country": "IT",
+   "bbox": [
+    15.052,
+    37.478,
+    15.122,
+    37.538
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/catane-2026-12-28/basemap.pmtiles",
+     "size": 3740087,
+     "sha256": "bfec55babd6e6905bcdeefd018cd0ff8d0058b7185dbc2ebb77425b84e8c8665"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/catane-2026-12-28/places.sqlite",
+     "size": 811008,
+     "sha256": "181b9a409b99cce8ab3af2db0907c7d77b115f717ce6bb51128a45005d827c62"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/catane-2026-12-28/routing.bin",
+     "size": 727209,
+     "sha256": "046a58f98562b8652b17e1a8a4ca322b341782e5f2a9a09fecb6f406b1f83f14"
+    }
+   }
+  },
+  {
    "id": "funchal",
    "names": {
     "local": "Funchal",
@@ -100,6 +236,40 @@
      "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/funchal-2026-12-27.1/routing.bin",
      "size": 1142940,
      "sha256": "354a61aff83df67049819b48c1a3bfdc301db11bd6f8e9302600b031f565321d"
+    }
+   }
+  },
+  {
+   "id": "genes",
+   "names": {
+    "local": "Genova",
+    "fr": "Gênes",
+    "en": "Genoa"
+   },
+   "country": "IT",
+   "bbox": [
+    8.875,
+    44.385,
+    8.968,
+    44.435
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/genes-2026-12-28/basemap.pmtiles",
+     "size": 4797799,
+     "sha256": "8b7e09028bf0c47b66fe75e39c0e72281afb2bc72287d9dab9f93e44e9c10141"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/genes-2026-12-28/places.sqlite",
+     "size": 1032192,
+     "sha256": "c9ea2aaec0dff60a390579e6a5ebd9fd550f771a075eb1b186eeb07eb9551288"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/genes-2026-12-28/routing.bin",
+     "size": 1103544,
+     "sha256": "4c324256474c73e03fc37fb9df304c03aacb559b3f808495042607f0b31d5b1e"
     }
    }
   },
@@ -242,6 +412,40 @@
    }
   },
   {
+   "id": "la-spezia",
+   "names": {
+    "local": "La Spezia",
+    "fr": "La Spezia",
+    "en": "La Spezia"
+   },
+   "country": "IT",
+   "bbox": [
+    9.788,
+    44.078,
+    9.878,
+    44.132
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/la-spezia-2026-12-28/basemap.pmtiles",
+     "size": 3932302,
+     "sha256": "ba275a5ba254731153b4b9b1c181f10fc067907c6b71c1c698a120b1a1ea24be"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/la-spezia-2026-12-28/places.sqlite",
+     "size": 270336,
+     "sha256": "8fb877760181a5d677af254616568eff693d8c6c6ece361b43e35f7caeb69243"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/la-spezia-2026-12-28/routing.bin",
+     "size": 495363,
+     "sha256": "dc26b59aec6b40cff9cdc845d2336543e7a494d81f187dd00fb834fb540909a9"
+    }
+   }
+  },
+  {
    "id": "lisbonne",
    "names": {
     "local": "Lisboa",
@@ -272,6 +476,108 @@
      "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/lisbonne-2026-12-27.1/routing.bin",
      "size": 4064648,
      "sha256": "6319707cb9df326ed654f10795bc31ca43d676b8a4f0919d6552d1ab3b1f5c83"
+    }
+   }
+  },
+  {
+   "id": "marseille",
+   "names": {
+    "local": "Marseille",
+    "fr": "Marseille",
+    "en": "Marseille"
+   },
+   "country": "FR",
+   "bbox": [
+    5.32,
+    43.262,
+    5.42,
+    43.362
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/marseille-2026-12-28/basemap.pmtiles",
+     "size": 8814719,
+     "sha256": "c95ef81b45f1d431afd9d3afae16f7b907f3d1f7fd7dd99b49fb9fa5be347019"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/marseille-2026-12-28/places.sqlite",
+     "size": 1265664,
+     "sha256": "e11cf41c6e215b88d97441b559e14e07d398344ab9f740603ccf4e573d92ce18"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/marseille-2026-12-28/routing.bin",
+     "size": 1551437,
+     "sha256": "deaba22c91d300e6dae307ccb0498bc0c75dee35dbd61f4fc3febbd6d86ee4c2"
+    }
+   }
+  },
+  {
+   "id": "naples",
+   "names": {
+    "local": "Napoli",
+    "fr": "Naples",
+    "en": "Naples"
+   },
+   "country": "IT",
+   "bbox": [
+    14.2,
+    40.812,
+    14.302,
+    40.878
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/naples-2026-12-28/basemap.pmtiles",
+     "size": 4089621,
+     "sha256": "830bebd4b2fb2c4d6de8408e5b66a0baaf5ed35134130a445b038280b0ce41db"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/naples-2026-12-28/places.sqlite",
+     "size": 1036288,
+     "sha256": "89ee0c6d6b7b7a8f9e7af35d181e73619a32aee2810dd4a5c92271532cc7074d"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/naples-2026-12-28/routing.bin",
+     "size": 1132628,
+     "sha256": "2c722bee60d6c20585b7849db25e7d4bcf89b8dc182efc562111badf80ff7e37"
+    }
+   }
+  },
+  {
+   "id": "palerme",
+   "names": {
+    "local": "Palermo",
+    "fr": "Palerme",
+    "en": "Palermo"
+   },
+   "country": "IT",
+   "bbox": [
+    13.318,
+    38.092,
+    13.398,
+    38.155
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/palerme-2026-12-28/basemap.pmtiles",
+     "size": 3367144,
+     "sha256": "7adaa91e7a317ba00106e56e0c3ff659d6261165bfc81016d728012205660e1b"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/palerme-2026-12-28/places.sqlite",
+     "size": 819200,
+     "sha256": "4a226b25d193367b3c2548854c600b47b4ae9a509279ae2871c58683e88edae6"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/palerme-2026-12-28/routing.bin",
+     "size": 661328,
+     "sha256": "1bdebcb973a3a646c5598bd96639659cd5d1673b4232df365856277055c2b4c0"
     }
    }
   },
@@ -483,5 +789,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-27T19:18:21Z"
+ "generatedAt": "2026-12-28T19:13:09Z"
 }
