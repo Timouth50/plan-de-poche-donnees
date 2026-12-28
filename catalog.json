@@ -206,6 +206,40 @@
    }
   },
   {
+   "id": "civitavecchia",
+   "names": {
+    "local": "Civitavecchia",
+    "fr": "Civitavecchia",
+    "en": "Civitavecchia"
+   },
+   "country": "IT",
+   "bbox": [
+    11.75,
+    42.07,
+    11.83,
+    42.125
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/civitavecchia-2026-12-28/basemap.pmtiles",
+     "size": 1705805,
+     "sha256": "cb3e7e4f39b52ec3c9b8ccfe794c05cf6bd71c3af4a0680187c4b3dacbeea76d"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/civitavecchia-2026-12-28/places.sqlite",
+     "size": 188416,
+     "sha256": "045fca4118c2d38090c28b0eeb7379167c7de51dc9a237a2eb460d7f5e10fe7f"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/civitavecchia-2026-12-28/routing.bin",
+     "size": 148133,
+     "sha256": "7742d279e0cdadb13795ec670e9e5cd298e2b523a4288f19cd681a1d481c8a0a"
+    }
+   }
+  },
+  {
    "id": "funchal",
    "names": {
     "local": "Funchal",
@@ -789,5 +823,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-28T19:13:09Z"
+ "generatedAt": "2026-12-28T19:16:51Z"
 }
