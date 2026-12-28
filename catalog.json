@@ -240,6 +240,40 @@
    }
   },
   {
+   "id": "florence",
+   "names": {
+    "local": "Firenze",
+    "fr": "Florence",
+    "en": "Florence"
+   },
+   "country": "IT",
+   "bbox": [
+    11.205,
+    43.748,
+    11.305,
+    43.802
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/florence-2026-12-28/basemap.pmtiles",
+     "size": 7311599,
+     "sha256": "a1565928ded2adb9e92d035c6338572a2c2228616695ccacd0b43f42fc33bb01"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/florence-2026-12-28/places.sqlite",
+     "size": 1114112,
+     "sha256": "cdbbeef739142c7d77a29483c8c019919dc10e2d92157f2038d4e29fa3d0c0e2"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/florence-2026-12-28/routing.bin",
+     "size": 1552812,
+     "sha256": "2e6e9b8bade6f9bfd24692b9bed275b62e67591ef49351f5843478681268bb73"
+    }
+   }
+  },
+  {
    "id": "funchal",
    "names": {
     "local": "Funchal",
@@ -650,6 +684,40 @@
    }
   },
   {
+   "id": "rome",
+   "names": {
+    "local": "Roma",
+    "fr": "Rome",
+    "en": "Rome"
+   },
+   "country": "IT",
+   "bbox": [
+    12.43,
+    41.852,
+    12.53,
+    41.933
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/rome-2026-12-28/basemap.pmtiles",
+     "size": 9376981,
+     "sha256": "025b2056c62a7b80190fc0c659827002904a4bf94bf06d14a9dfd36f76a8fa18"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/rome-2026-12-28/places.sqlite",
+     "size": 2461696,
+     "sha256": "38aca4eb77e6e24da9976c78d7f01375c01a51b7d8e112cf7f42c93c62864fe9"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/rome-2026-12-28/routing.bin",
+     "size": 3574809,
+     "sha256": "83b32c9663a794c15480aadfebc4c21cc83b4359f61ce1e1488379ed05087772"
+    }
+   }
+  },
+  {
    "id": "saint-aubin-sur-mer-14",
    "names": {
     "local": "Saint-Aubin-sur-Mer (Calvados)",
@@ -714,6 +782,40 @@
      "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/santa-cruz-de-tenerife-2026-12-27.1/routing.bin",
      "size": 1299704,
      "sha256": "daeec0516e7735c1d24b484b0fb10d9b4a022bace18b041096200c62bde12581"
+    }
+   }
+  },
+  {
+   "id": "savone",
+   "names": {
+    "local": "Savona",
+    "fr": "Savone",
+    "en": "Savona"
+   },
+   "country": "IT",
+   "bbox": [
+    8.45,
+    44.282,
+    8.508,
+    44.328
+   ],
+   "formatVersion": 1,
+   "dataVersion": "2026-12-28",
+   "files": {
+    "basemap": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/savone-2026-12-28/basemap.pmtiles",
+     "size": 2250312,
+     "sha256": "c2d3b7ece2c97ff83bdcebaabe7e345e86da53ae4501c990059b649a728a59b4"
+    },
+    "places": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/savone-2026-12-28/places.sqlite",
+     "size": 233472,
+     "sha256": "3e9b6b89ac2c3721fd770793ab7f823a1e68cf15876f9f64aeec4a111f137b54"
+    },
+    "routing": {
+     "url": "https://github.com/Timouth50/plan-de-poche-donnees/releases/download/savone-2026-12-28/routing.bin",
+     "size": 250844,
+     "sha256": "9f5b200adc446fdbdeaa0ab14f881d280c0496e4e80c17396d57990077afbcbc"
     }
    }
   },
@@ -823,5 +925,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-28T19:16:51Z"
+ "generatedAt": "2026-12-28T20:05:41Z"
 }
